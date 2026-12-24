@@ -11,5 +11,4 @@ jobs:
     steps:
       - name: Print message
         run: echo "CI/CD pipeline running!"
-      - name: Intentional Fail Test
-        run: exit 1
+     
